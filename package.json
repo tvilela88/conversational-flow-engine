@@ -1,0 +1,35 @@
+{
+  "name": "conversational-flow-engine",
+  "version": "1.0.0",
+  "description": "Type-safe phase-based conversational state machine with lifecycle hooks and Redis persistence",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "conversation",
+    "state-machine",
+    "chatbot",
+    "flow-engine",
+    "phase-based",
+    "redis",
+    "typescript",
+    "lifecycle-hooks"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "ioredis": "^5.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
